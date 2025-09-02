@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro Torneo de Videojuegos Diego M</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #e0f2fe 0%, #fef3c7 100%);
+      font-family: Arial, sans-serif;
+    }
+    table {
+      border-collapse: collapse;
+      margin: 20px auto;
+    }
+    td {
+      border: 1px solid #000;
+      padding: 8px;
+    }
+    input[type="text"], input[type="email"], input[type="number"], input[type="date"] {
+      width: 180px;
+    }
+    .botones {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 style="text-align:center;">Formulario de inscripción</h1>
+
+  <form>
+    <table>
+      <tr>
+        <td><label for="nombre">Nombre del jugador:</label></td>
+        <td><input type="text" id="nombre" name="nombre" required minlength="3" maxlength="15"></td>
+      </tr>
+      <tr>
+        <td><label for="correo">Correo:</label></td>
+        <td><input type="email" id="correo" name="correo" required></td>
+      </tr>
+      <tr>
+        <td><label for="edad">Edad:</label></td>
+        <td><input type="number" id="edad" name="edad" min="12" max="40" required></td>
+      </tr>
+      <tr>
+        <td><label for="nick">Nickname:</label></td>
+        <td><input type="text" id="nick" name="nick" pattern="[A-Za-z0-9]+" required></td>
+      </tr>
+      <tr>
+        <td>Categoría:</td>
+        <td>
+          <input type="radio" id="principiante" name="categoria" value="Principiante" required>
+          <label for="principiante">Principiante</label>
+          <input type="radio" id="intermedio" name="categoria" value="Intermedio">
+          <label for="intermedio">Intermedio</label>
+          <input type="radio" id="experto" name="categoria" value="Experto">
+          <label for="experto">Experto</label>
+        </td>
+      </tr>
+      <tr>
+        <td>Juegos favoritos:</td>
+        <td>
+          <input type="checkbox" id="minecraft" name="juegos" value="Minecraft">
+          <label for="minecraft">Minecraft</label>
+          <input type="checkbox" id="fifa" name="juegos" value="FIFA">
+          <label for="fifa">FIFA</label>
+          <input type="checkbox" id="r6" name="juegos" value="Rainbow 6 Siege">
+          <label for="r6">Rainbow 6 Siege</label>
+        </td>
+      </tr>
+      <tr>
+        <td><label for="fecha">Fecha inscripción:</label></td>
+        <td><input type="date" id="fecha" name="fecha" min="2025-01-01" max="2025-12-31" required></td>
+      </tr>
+      <tr>
+        <td colspan="2" class="botones">
+          <input type="submit" value="Enviar">
+          <input type="reset" value="Restablecer">
+        </td>
+      </tr>
+    </table>
+  </form>
+
+</body>
+</html>
